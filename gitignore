@@ -1,0 +1,99 @@
+# ==============================
+# Arduino IDE installation (the app itself, not your code)
+# ==============================
+Arduino IDE/
+Arduino IDE*/
+arduino-ide*/
+*.exe
+*.dll
+*.msi
+
+# ==============================
+# Libraries, cores and board packages (re-installable)
+# ==============================
+libraries/
+hardware/
+packages/
+staging/
+.arduino15/
+.arduinoIDE/
+.arduino-ide/
+.vscode-arduino/
+
+# ==============================
+# Build output / compiled artifacts
+# ==============================
+build/
+Build/
+out/
+dist/
+*.hex
+*.elf
+*.bin
+*.eep
+*.lst
+*.map
+*.o
+*.a
+*.d
+*.s
+*.lss
+*.sym
+*.uf2
+*.ino.cpp
+*.ino.elf
+*.ino.hex
+*.ino.with_bootloader.*
+
+# ==============================
+# Editor / IDE settings
+# ==============================
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-workspace
+*.sublime-project
+.cproject
+.project
+.settings/
+c_cpp_properties.json
+arduino.json
+
+# ==============================
+# Dependencies and package managers
+# ==============================
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ==============================
+# Logs, temp and cache files
+# ==============================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.cache/
+tmp/
+temp/
+
+# ==============================
+# OS junk
+# ==============================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ==============================
+# Secrets (Wi-Fi passwords, API keys, etc.)
+# ==============================
+secrets.h
+credentials.h
+*.env
+.env
