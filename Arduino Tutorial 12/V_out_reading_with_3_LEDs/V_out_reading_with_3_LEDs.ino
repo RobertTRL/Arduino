@@ -20,7 +20,7 @@ void loop() {
   Serial.print("Potentiometer voltage is: ");
   Serial.println(V_out);
   digitalWrite(warningPin, (V_out > 4.0));
-  digitalWrite(alertPin, (V_out <= 3.0 && V_out >= 4.0));
+  digitalWrite(alertPin, (V_out >= 3.0 && V_out <= 4.0));
   digitalWrite(okPin, (V_out < 3.0));
   delay(delay_ms);
 }
