@@ -2,7 +2,7 @@
 
 int yellowPin = 6;
 int redPin = 9;
-int delay_ms = 250;
+int delay_ms = 500;
 int redCount = 0, yellowCount = 0;
 
 void setup() {
@@ -16,6 +16,8 @@ void loop() {
   digitalWrite(yellowPin, (yellowCount++ < 3));
   digitalWrite(redPin, (redCount++ < 5));
   delay(delay_ms);
+
   digitalWrite(yellowPin, LOW);
   digitalWrite(redPin, LOW);
+  delay(delay_ms);
 }
