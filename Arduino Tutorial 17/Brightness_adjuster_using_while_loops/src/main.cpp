@@ -1,18 +1,29 @@
 #include <Arduino.h>
 
-// put function declarations here:
-int myFunction(int, int);
+int analogPin = A0;
+int ledPin = 8;
+int delay_ms = 500;
+int potValue;
 
 void setup() {
   // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+  pinMode(ledPin, OUTPUT);
+  pinMode(analogPin, INPUT);
+  Serial.begin(9600);
 }
 
 void loop() {
   // put your main code here, to run repeatedly:
-}
+  potValue = analogRead(analogPin);
+  Serial.println(potValue);
+  delay(delay_ms);
 
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
+  while (potValue > 1000) {
+    digitalWrite(ledPin, HIGH);
+    potValue = analogRead(analogPin);
+    Serial.println(potValue);
+    delay(delay_ms);
+  }
+
+  digitalWrite(ledPin, LOW);
 }
