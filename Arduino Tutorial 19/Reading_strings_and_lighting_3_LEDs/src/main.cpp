@@ -22,9 +22,10 @@ void loop() {
     ;
   
   response = Serial.readString();
+  Serial.println(response);
 
   digitalWrite(redPin, (response == "red"));
   digitalWrite(yellowPin, (response == "yellow"));
   digitalWrite(greenPin, (response == "green"));
-  
+
 }
