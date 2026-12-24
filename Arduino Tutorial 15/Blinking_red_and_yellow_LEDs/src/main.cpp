@@ -1,18 +1,21 @@
 #include <Arduino.h>
 
-// put function declarations here:
-int myFunction(int, int);
+int yellowPin = 6;
+int redPin = 9;
+int delay_ms = 250;
+int redCount = 0, yellowCount = 0;
 
 void setup() {
   // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+  pinMode(yellowPin, OUTPUT);
+  pinMode(redPin, OUTPUT);
 }
 
 void loop() {
   // put your main code here, to run repeatedly:
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
+  digitalWrite(yellowPin, (yellowCount++ < 3));
+  digitalWrite(redPin, (redCount++ < 5));
+  delay(delay_ms);
+  digitalWrite(yellowPin, LOW);
+  digitalWrite(redPin, LOW);
 }
