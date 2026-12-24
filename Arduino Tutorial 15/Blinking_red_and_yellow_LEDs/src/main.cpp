@@ -14,7 +14,7 @@ void setup() {
 void loop() {
   // put your main code here, to run repeatedly:
   digitalWrite(yellowPin, (yellowCount++ < 3));
-  digitalWrite(redPin, (redCount++ < 5));
+  digitalWrite(redPin, (yellowCount > 3 && redCount++ < 5));
   delay(delay_ms);
 
   digitalWrite(yellowPin, LOW);
