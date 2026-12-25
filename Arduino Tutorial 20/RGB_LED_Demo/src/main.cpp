@@ -22,7 +22,8 @@ void loop() {
     ;
 
   myColour = Serial.readString();
-  
+  Serial.println(myColour);
+
   digitalWrite(redPin, (myColour == "red"));
   digitalWrite(bluePin, (myColour == "blue"));
   digitalWrite(greenPin, (myColour == "green"));
