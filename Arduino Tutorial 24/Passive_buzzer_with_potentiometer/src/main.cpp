@@ -1,18 +1,21 @@
 #include <Arduino.h>
 
-// put function declarations here:
-int myFunction(int, int);
+int potValue, potPin = A0, buzzerPin = 8;
+float buzzerDelay;
 
 void setup() {
   // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+  pinMode(potPin, INPUT);
+  pinMode(buzzerPin, OUTPUT);
+  
 }
 
 void loop() {
   // put your main code here, to run repeatedly:
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
+  potValue = analogRead(potPin);
+  buzzerDelay = (9940.0 / 1023.0) * potValue + 60;
+  digitalWrite(buzzerPin, HIGH);
+  delayMicroseconds(buzzerDelay);
+  digitalWrite(buzzerPin, LOW);
+  delayMicroseconds(buzzerDelay);
 }
