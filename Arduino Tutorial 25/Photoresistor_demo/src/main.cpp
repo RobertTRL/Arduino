@@ -1,16 +1,18 @@
 #include <Arduino.h>
 
-int lightPin = A0, lightValue;
+int lightPin = A0, lightValue, redPin, greenPin;
 
 void setup() {
   // put your setup code here, to run once:
   pinMode(lightPin, INPUT);
-  Serial.begin(9600);
+  pinMode(redPin, OUTPUT);
+  pinMode(greenPin, OUTPUT);
 }
 
 void loop() {
   // put your main code here, to run repeatedly:
   lightValue = analogRead(lightPin);
-  Serial.println(lightValue);
+  digitalWrite(redPin, lightValue <= 130);
+  digitalWrite(greenPin, lightValue > 130);
   delay(250);
 }
