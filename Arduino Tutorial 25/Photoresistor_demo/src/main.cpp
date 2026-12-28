@@ -1,6 +1,6 @@
 #include <Arduino.h>
 
-int lightPin = A0, lightValue, redPin, greenPin;
+int lightPin = A0, lightValue, redPin = 12, greenPin = 8;
 
 void setup() {
   // put your setup code here, to run once:
