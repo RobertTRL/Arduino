@@ -12,4 +12,5 @@ void loop() {
   // put your main code here, to run repeatedly:
   lightValue = analogRead(lightPin);
   Serial.println(lightValue);
+  delay(250);
 }
